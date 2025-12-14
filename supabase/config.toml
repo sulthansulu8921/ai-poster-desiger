@@ -1,0 +1,4 @@
+project_id = "xjvsmwetlcksiixyypqf"
+
+[functions.generate-poster]
+verify_jwt = false
